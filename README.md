@@ -21,9 +21,7 @@
 
 OpenFinder is an independent project and is not affiliated with or endorsed by Apple.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/openfinder](https://gitguy268.github.io/openfinder/) · [openfinder-six.vercel.app](https://openfinder-six.vercel.app)
-<!-- /live-links -->
 
 ## Install with Homebrew
 
@@ -33,7 +31,6 @@ brew install gitguy268/tap/openfinder
 openfinder --open    # http://localhost:4627/
 ```
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer.
@@ -61,7 +58,6 @@ openfinder --open    # http://localhost:4627/
    On a Mac you can double-click `start.command` instead of these two steps.
 
 5. **Open <http://localhost:4627/>** in Chrome, Edge, Brave, Opera or Arc. Press `Ctrl+C` to stop.
-<!-- run-steps:end -->
 
 ## Quick start
 
